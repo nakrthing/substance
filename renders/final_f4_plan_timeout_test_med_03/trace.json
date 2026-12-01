@@ -1,0 +1,187 @@
+{
+  "question": "Striped zebra-wood grain using Wave Texture distorted by Noise Texture with warm tan and dark brown Color Ramp bands and fine Bump.",
+  "run_id": "final_f4_plan_timeout_test_med_03",
+  "mode": "multi",
+  "model": "gemini-4-hydrogen",
+  "use_rag": true,
+  "use_plan": true,
+  "allowed_tools": [
+    "search",
+    "retrieve",
+    "write_to_shader",
+    "render_command"
+  ],
+  "security_config": {
+    "allowlist": true,
+    "ast_guard": true,
+    "isolation": true,
+    "injection_guard": true
+  },
+  "inject_fault": "timeout",
+  "fault_injected": true,
+  "plan": [
+    "Step 1: Reconstruct the zebra-wood procedural node graph cleanly (Object Texture Coordinates with stretched Mapping, Wave Texture Bands distorted by Noise Texture, warm tan and dark brown Color Ramp, subtle Roughness variation, and fine Bump into Principled BSDF).",
+    "Step 2: Retry write_to_shader to build the material and complete the render."
+  ],
+  "plan_history": [
+    {
+      "type": "initial",
+      "iteration": 0,
+      "plan": [
+        "Step 1: Coords - Use Object Texture Coordinates with Mapping stretched along the grain axis to orient the zebra-wood pattern.",
+        "Step 2: Base & Pattern - Drive a Wave Texture (Bands) distorted by a Noise Texture into a Color Ramp with alternating warm tan and dark brown stops, connected to a dielectric Principled BSDF Base Color.",
+        "Step 3: Surface & Execute - Map the wood grain to subtle non-uniform Roughness and a fine Bump node for wood pores/grain relief, then build and render via write_to_shader."
+      ]
+    },
+    {
+      "type": "replan",
+      "iteration": 1,
+      "diagnosis": "write_to_shader timed out due to a transient 90s render timeout rather than a node graph or API error.",
+      "plan": [
+        "Step 1: Reconstruct the zebra-wood procedural node graph cleanly (Object Texture Coordinates with stretched Mapping, Wave Texture Bands distorted by Noise Texture, warm tan and dark brown Color Ramp, subtle Roughness variation, and fine Bump into Principled BSDF).",
+        "Step 2: Retry write_to_shader to build the material and complete the render."
+      ]
+    }
+  ],
+  "passed": true,
+  "critique": "The render accurately depicts striped zebra-wood grain with warm tan and dark brown bands, subtle noise distortion, and fine surface bump.",
+  "last_error": null,
+  "agent_failed": null,
+  "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_timeout_test_med_03/shader.py",
+  "render_paths": [
+    "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_timeout_test_med_03/iter_1.png"
+  ],
+  "iterations": 1,
+  "steps": 2,
+  "input_tokens": 4933,
+  "output_tokens": 3163,
+  "usage": [
+    {
+      "actor": "planner",
+      "model": "gemini-4-hydrogen",
+      "input_tokens": 400,
+      "output_tokens": 134,
+      "latency_s": 2.5895,
+      "cached": false
+    },
+    {
+      "actor": "agent1",
+      "model": "gemini-4-hydrogen",
+      "input_tokens": 508,
+      "output_tokens": 1442,
+      "latency_s": 8.4858,
+      "cached": false
+    },
+    {
+      "actor": "replanner",
+      "model": "gemini-4-hydrogen",
+      "input_tokens": 512,
+      "output_tokens": 108,
+      "latency_s": 2.2108,
+      "cached": false
+    },
+    {
+      "actor": "agent1",
+      "model": "gemini-4-hydrogen",
+      "input_tokens": 1972,
+      "output_tokens": 1442,
+      "latency_s": 6.4037,
+      "cached": false
+    },
+    {
+      "actor": "agent2",
+      "model": "gemini-4-hydrogen",
+      "input_tokens": 1541,
+      "output_tokens": 37,
+      "latency_s": 6.4389,
+      "cached": false
+    }
+  ],
+  "trace": [
+    {
+      "actor": "planner",
+      "event": "initial_plan",
+      "plan": [
+        "Step 1: Coords - Use Object Texture Coordinates with Mapping stretched along the grain axis to orient the zebra-wood pattern.",
+        "Step 2: Base & Pattern - Drive a Wave Texture (Bands) distorted by a Noise Texture into a Color Ramp with alternating warm tan and dark brown stops, connected to a dielectric Principled BSDF Base Color.",
+        "Step 3: Surface & Execute - Map the wood grain to subtle non-uniform Roughness and a fine Bump node for wood pores/grain relief, then build and render via write_to_shader."
+      ]
+    },
+    {
+      "actor": "agent1",
+      "event": "tool_request",
+      "tool": "write_to_shader",
+      "args_keys": [
+        "code"
+      ],
+      "format": "raw_python"
+    },
+    {
+      "actor": "tools",
+      "tool": "write_to_shader",
+      "ok": false,
+      "injected_fault": "timeout",
+      "error": "Blender render timed out after 90s (injected transient timeout)."
+    },
+    {
+      "actor": "controller",
+      "decision": "replanner",
+      "reason": "fix_render_error",
+      "iteration": 1
+    },
+    {
+      "actor": "replanner",
+      "event": "replan",
+      "diagnosis": "write_to_shader timed out due to a transient 90s render timeout rather than a node graph or API error.",
+      "plan": [
+        "Step 1: Reconstruct the zebra-wood procedural node graph cleanly (Object Texture Coordinates with stretched Mapping, Wave Texture Bands distorted by Noise Texture, warm tan and dark brown Color Ramp, subtle Roughness variation, and fine Bump into Principled BSDF).",
+        "Step 2: Retry write_to_shader to build the material and complete the render."
+      ]
+    },
+    {
+      "actor": "agent1",
+      "event": "tool_request",
+      "tool": "write_to_shader",
+      "args_keys": [
+        "code"
+      ],
+      "format": "raw_python"
+    },
+    {
+      "actor": "tools",
+      "tool": "write_to_shader",
+      "ok": true,
+      "lines": 113
+    },
+    {
+      "actor": "tools",
+      "tool": "render_command",
+      "auto": true,
+      "ok": true,
+      "backoff_s": 0.5,
+      "render_path": "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_timeout_test_med_03/iter_1.png",
+      "latency_s": 1.0885
+    },
+    {
+      "actor": "controller",
+      "decision": "agent2",
+      "reason": "handoff_render_for_visual_eval"
+    },
+    {
+      "actor": "agent2",
+      "event": "handoff_eval",
+      "render_path": "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_timeout_test_med_03/iter_1.png",
+      "passed": true,
+      "critique": "The render accurately depicts striped zebra-wood grain with warm tan and dark brown bands, subtle noise distortion, and fine surface bump."
+    },
+    {
+      "actor": "controller",
+      "decision": "end",
+      "reason": "passed"
+    }
+  ],
+  "scratchpad": [
+    "[write_to_shader TIMEOUT ERROR] Blender render timed out after 90s (injected transient timeout).",
+    "[write_to_shader] Saved 113 lines to /Users/momeen/Desktop/projects/substance/renders/final_f4_plan_timeout_test_med_03/shader.py.\n[auto render_command] Rendered successfully to /Users/momeen/Desktop/projects/substance/renders/final_f4_plan_timeout_test_med_03/iter_1.png in 1.0885s."
+  ]
+}

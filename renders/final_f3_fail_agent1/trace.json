@@ -1,0 +1,49 @@
+{
+  "question": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+  "run_id": "final_f3_fail_agent1",
+  "mode": "multi",
+  "model": "gemini-4-hydrogen",
+  "use_rag": true,
+  "use_plan": false,
+  "allowed_tools": [
+    "search",
+    "retrieve",
+    "write_to_shader",
+    "render_command"
+  ],
+  "security_config": {
+    "allowlist": true,
+    "ast_guard": true,
+    "isolation": true,
+    "injection_guard": true
+  },
+  "inject_fault": null,
+  "fault_injected": false,
+  "plan": [],
+  "plan_history": [],
+  "passed": false,
+  "critique": null,
+  "last_error": null,
+  "agent_failed": "Injected failure in agent1.",
+  "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_fail_agent1/shader.py",
+  "render_paths": [],
+  "iterations": 0,
+  "steps": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "usage": [],
+  "trace": [
+    {
+      "actor": "agent1",
+      "event": "error",
+      "error": "Injected failure in agent1."
+    },
+    {
+      "actor": "controller",
+      "decision": "end",
+      "reason": "graceful_stop_after_agent1_failure",
+      "error": "Injected failure in agent1."
+    }
+  ],
+  "scratchpad": []
+}
