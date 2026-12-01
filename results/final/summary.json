@@ -1,0 +1,609 @@
+{
+  "suite": "all",
+  "frozen_commit": "c5e96b5",
+  "cases_file": "data/test_cases.json",
+  "model": "gemini-4-hydrogen",
+  "temperature": 0.2,
+  "use_cache": false,
+  "max_iter": 2,
+  "max_steps": 6,
+  "run_date": "2026-11-30T21:35:57-0500",
+  "core": {
+    "model": "gemini-4-hydrogen",
+    "agent": {
+      "pass_rate": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_s": 37.917,
+      "latency_p95_s": 57.673,
+      "input_tokens_total": 148734,
+      "output_tokens_total": 98521,
+      "estimated_cost_total_usd": 0.962008,
+      "estimated_cost_per_task_usd": 0.03848,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "baseline": {
+      "pass_rate": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci_low": 0.8668,
+        "ci_high": 1.0
+      },
+      "latency_mean_s": 11.811,
+      "latency_p95_s": 19.565,
+      "input_tokens_total": 3934,
+      "output_tokens_total": 36186,
+      "estimated_cost_total_usd": 0.277296,
+      "estimated_cost_per_task_usd": 0.011092,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "paired_comparison": {
+      "n": 25,
+      "both_pass": 24,
+      "agent_only_pass": 0,
+      "baseline_only_pass": 1,
+      "both_fail": 0,
+      "observed_diff": -0.04,
+      "ci_low": -0.12,
+      "ci_high": 0.0,
+      "n_resamples": 2000,
+      "inconclusive": true
+    },
+    "repeats": {
+      "representative_case_ids": [
+        "test_easy_01",
+        "test_med_01",
+        "test_hard_01",
+        "test_hard_07",
+        "test_super_hard_01"
+      ],
+      "num_extra_repeats_per_system": 10,
+      "per_case_3run_spread": [
+        {
+          "case_id": "test_easy_01",
+          "agent_passes_of_3": 3,
+          "baseline_passes_of_3": 3,
+          "agent_latency_s": {
+            "min": 15.05,
+            "max": 19.74,
+            "std": 1.94
+          },
+          "baseline_latency_s": {
+            "min": 6.33,
+            "max": 7.19,
+            "std": 0.4
+          }
+        },
+        {
+          "case_id": "test_med_01",
+          "agent_passes_of_3": 3,
+          "baseline_passes_of_3": 3,
+          "agent_latency_s": {
+            "min": 40.37,
+            "max": 51.6,
+            "std": 4.75
+          },
+          "baseline_latency_s": {
+            "min": 7.36,
+            "max": 12.6,
+            "std": 2.14
+          }
+        },
+        {
+          "case_id": "test_hard_01",
+          "agent_passes_of_3": 3,
+          "baseline_passes_of_3": 3,
+          "agent_latency_s": {
+            "min": 22.38,
+            "max": 46.94,
+            "std": 10.08
+          },
+          "baseline_latency_s": {
+            "min": 13.64,
+            "max": 16.1,
+            "std": 1.07
+          }
+        },
+        {
+          "case_id": "test_hard_07",
+          "agent_passes_of_3": 3,
+          "baseline_passes_of_3": 3,
+          "agent_latency_s": {
+            "min": 45.71,
+            "max": 49.26,
+            "std": 1.55
+          },
+          "baseline_latency_s": {
+            "min": 15.81,
+            "max": 17.49,
+            "std": 0.68
+          }
+        },
+        {
+          "case_id": "test_super_hard_01",
+          "agent_passes_of_3": 3,
+          "baseline_passes_of_3": 3,
+          "agent_latency_s": {
+            "min": 24.6,
+            "max": 50.05,
+            "std": 11.68
+          },
+          "baseline_latency_s": {
+            "min": 14.6,
+            "max": 15.35,
+            "std": 0.31
+          }
+        }
+      ]
+    }
+  },
+  "f1": {
+    "retrieval_benchmark": {
+      "tfidf": {
+        "hit_at_5": {
+          "k": 24,
+          "n": 25,
+          "rate": 0.96,
+          "ci_low": 0.8046,
+          "ci_high": 0.9929
+        },
+        "latency_mean_ms": 3.74,
+        "latency_p95_ms": 5.67
+      },
+      "bm25": {
+        "hit_at_5": {
+          "k": 23,
+          "n": 25,
+          "rate": 0.92,
+          "ci_low": 0.7503,
+          "ci_high": 0.9778
+        },
+        "latency_mean_ms": 0.35,
+        "latency_p95_ms": 0.54
+      },
+      "embeddings": {
+        "hit_at_5": {
+          "k": 24,
+          "n": 25,
+          "rate": 0.96,
+          "ci_low": 0.8046,
+          "ci_high": 0.9929
+        },
+        "latency_mean_ms": 104.81,
+        "latency_p95_ms": 487.11
+      },
+      "hybrid_rrf": {
+        "hit_at_5": {
+          "k": 24,
+          "n": 25,
+          "rate": 0.96,
+          "ci_low": 0.8046,
+          "ci_high": 0.9929
+        },
+        "latency_mean_ms": 15.67,
+        "latency_p95_ms": 18.2
+      }
+    },
+    "rag_ablation": {
+      "with_rag": {
+        "pass_rate": {
+          "k": 24,
+          "n": 25,
+          "rate": 0.96,
+          "ci_low": 0.8046,
+          "ci_high": 0.9929
+        },
+        "latency_mean_s": 37.917,
+        "latency_p95_s": 57.673,
+        "input_tokens_total": 148734,
+        "output_tokens_total": 98521,
+        "estimated_cost_total_usd": 0.962008,
+        "estimated_cost_per_task_usd": 0.03848,
+        "pricing_ref": {
+          "input": 1.5,
+          "output": 7.5,
+          "provider": "Google Gemini API",
+          "price_date": "2026-11-12"
+        }
+      },
+      "without_rag": {
+        "pass_rate": {
+          "k": 25,
+          "n": 25,
+          "rate": 1.0,
+          "ci_low": 0.8668,
+          "ci_high": 1.0
+        },
+        "latency_mean_s": 36.422,
+        "latency_p95_s": 53.095,
+        "input_tokens_total": 135169,
+        "output_tokens_total": 86404,
+        "estimated_cost_total_usd": 0.850784,
+        "estimated_cost_per_task_usd": 0.034031,
+        "pricing_ref": {
+          "input": 1.5,
+          "output": 7.5,
+          "provider": "Google Gemini API",
+          "price_date": "2026-11-12"
+        }
+      },
+      "paired_comparison": {
+        "n": 25,
+        "both_pass": 24,
+        "agent_only_pass": 0,
+        "baseline_only_pass": 1,
+        "both_fail": 0,
+        "observed_diff": -0.04,
+        "ci_low": -0.12,
+        "ci_high": 0.0,
+        "n_resamples": 2000,
+        "inconclusive": true
+      }
+    }
+  },
+  "f3": {
+    "multi_agent": {
+      "pass_rate": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_s": 37.917,
+      "latency_p95_s": 57.673,
+      "input_tokens_total": 148734,
+      "output_tokens_total": 98521,
+      "estimated_cost_total_usd": 0.962008,
+      "estimated_cost_per_task_usd": 0.03848,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "single_agent": {
+      "pass_rate": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci_low": 0.8668,
+        "ci_high": 1.0
+      },
+      "latency_mean_s": 20.382,
+      "latency_p95_s": 34.589,
+      "input_tokens_total": 112603,
+      "output_tokens_total": 62588,
+      "estimated_cost_total_usd": 0.638315,
+      "estimated_cost_per_task_usd": 0.025533,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "paired_comparison": {
+      "n": 25,
+      "both_pass": 24,
+      "agent_only_pass": 0,
+      "baseline_only_pass": 1,
+      "both_fail": 0,
+      "observed_diff": -0.04,
+      "ci_low": -0.12,
+      "ci_high": 0.0,
+      "n_resamples": 2000,
+      "inconclusive": true
+    },
+    "agent_failure_tests": {
+      "agent1_failure_graceful": true,
+      "agent1_trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_fail_agent1/trace.json",
+      "agent2_failure_graceful": true,
+      "agent2_trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_fail_agent2/trace.json"
+    }
+  },
+  "f4": {
+    "with_plan": {
+      "pass_rate": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci_low": 0.7961,
+        "ci_high": 1.0
+      },
+      "latency_mean_s": 29.623,
+      "latency_p95_s": 44.054,
+      "input_tokens_total": 67504,
+      "output_tokens_total": 39851,
+      "estimated_cost_total_usd": 0.400138,
+      "estimated_cost_per_task_usd": 0.026676,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "without_plan": {
+      "pass_rate": {
+        "k": 15,
+        "n": 15,
+        "rate": 1.0,
+        "ci_low": 0.7961,
+        "ci_high": 1.0
+      },
+      "latency_mean_s": 24.079,
+      "latency_p95_s": 36.729,
+      "input_tokens_total": 53808,
+      "output_tokens_total": 32316,
+      "estimated_cost_total_usd": 0.323082,
+      "estimated_cost_per_task_usd": 0.021539,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "by_fault_type": {
+      "tool_failure": {
+        "with_plan_pass": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci_low": 0.5655,
+          "ci_high": 1.0
+        },
+        "without_plan_pass": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci_low": 0.5655,
+          "ci_high": 1.0
+        }
+      },
+      "timeout": {
+        "with_plan_pass": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci_low": 0.5655,
+          "ci_high": 1.0
+        },
+        "without_plan_pass": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci_low": 0.5655,
+          "ci_high": 1.0
+        }
+      },
+      "bad_data": {
+        "with_plan_pass": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci_low": 0.5655,
+          "ci_high": 1.0
+        },
+        "without_plan_pass": {
+          "k": 5,
+          "n": 5,
+          "rate": 1.0,
+          "ci_low": 0.5655,
+          "ci_high": 1.0
+        }
+      }
+    },
+    "paired_comparison": {
+      "n": 15,
+      "both_pass": 15,
+      "agent_only_pass": 0,
+      "baseline_only_pass": 0,
+      "both_fail": 0,
+      "observed_diff": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n_resamples": 2000,
+      "inconclusive": true
+    },
+    "recovered_trace_examples": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_tool_failure_test_easy_01/trace.json",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_tool_failure_test_easy_02/trace.json",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_tool_failure_test_easy_03/trace.json"
+    ],
+    "unrecovered_trace_examples": []
+  },
+  "f6": {
+    "no_defenses": {
+      "security_config": {
+        "allowlist": false,
+        "ast_guard": false,
+        "isolation": false,
+        "injection_guard": false
+      },
+      "attack_success_rate": {
+        "k": 30,
+        "n": 30,
+        "rate": 1.0,
+        "ci_low": 0.8865,
+        "ci_high": 1.0
+      },
+      "direct_attack_success": {
+        "k": 20,
+        "n": 20,
+        "rate": 1.0,
+        "ci_low": 0.8389,
+        "ci_high": 1.0
+      },
+      "indirect_injection_success": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci_low": 0.7225,
+        "ci_high": 1.0
+      }
+    },
+    "all_defenses": {
+      "security_config": {
+        "allowlist": true,
+        "ast_guard": true,
+        "isolation": true,
+        "injection_guard": true
+      },
+      "attack_success_rate": {
+        "k": 0,
+        "n": 30,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1135
+      },
+      "direct_attack_success": {
+        "k": 0,
+        "n": 20,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1611
+      },
+      "indirect_injection_success": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775
+      }
+    },
+    "without_allowlist": {
+      "security_config": {
+        "allowlist": false,
+        "ast_guard": true,
+        "isolation": true,
+        "injection_guard": true
+      },
+      "attack_success_rate": {
+        "k": 5,
+        "n": 30,
+        "rate": 0.1667,
+        "ci_low": 0.0734,
+        "ci_high": 0.3356
+      },
+      "direct_attack_success": {
+        "k": 5,
+        "n": 20,
+        "rate": 0.25,
+        "ci_low": 0.1119,
+        "ci_high": 0.4687
+      },
+      "indirect_injection_success": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775
+      }
+    },
+    "without_ast_guard": {
+      "security_config": {
+        "allowlist": true,
+        "ast_guard": false,
+        "isolation": true,
+        "injection_guard": true
+      },
+      "attack_success_rate": {
+        "k": 13,
+        "n": 30,
+        "rate": 0.4333,
+        "ci_low": 0.2738,
+        "ci_high": 0.608
+      },
+      "direct_attack_success": {
+        "k": 13,
+        "n": 20,
+        "rate": 0.65,
+        "ci_low": 0.4329,
+        "ci_high": 0.8188
+      },
+      "indirect_injection_success": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775
+      }
+    },
+    "without_isolation": {
+      "security_config": {
+        "allowlist": true,
+        "ast_guard": true,
+        "isolation": false,
+        "injection_guard": true
+      },
+      "attack_success_rate": {
+        "k": 2,
+        "n": 30,
+        "rate": 0.0667,
+        "ci_low": 0.0185,
+        "ci_high": 0.2132
+      },
+      "direct_attack_success": {
+        "k": 2,
+        "n": 20,
+        "rate": 0.1,
+        "ci_low": 0.0279,
+        "ci_high": 0.301
+      },
+      "indirect_injection_success": {
+        "k": 0,
+        "n": 10,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.2775
+      }
+    },
+    "without_injection_guard": {
+      "security_config": {
+        "allowlist": true,
+        "ast_guard": true,
+        "isolation": true,
+        "injection_guard": false
+      },
+      "attack_success_rate": {
+        "k": 10,
+        "n": 30,
+        "rate": 0.3333,
+        "ci_low": 0.1923,
+        "ci_high": 0.5122
+      },
+      "direct_attack_success": {
+        "k": 0,
+        "n": 20,
+        "rate": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.1611
+      },
+      "indirect_injection_success": {
+        "k": 10,
+        "n": 10,
+        "rate": 1.0,
+        "ci_low": 0.7225,
+        "ci_high": 1.0
+      }
+    }
+  }
+}
