@@ -1,0 +1,38 @@
+[
+  {
+    "id": "rep_easy_01",
+    "difficulty": "easy",
+    "representative": true,
+    "prompt": "Warm satin rose-gold metal with metallic 1.0, subtle pinkish-copper tint, and low-medium roughness (~0.18).",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "rep_med_01",
+    "difficulty": "medium",
+    "representative": true,
+    "prompt": "Aged sandstone blocks using Brick Texture with sandy beige color variation, Noise Texture roughness modulation, and carved mortar Bump.",
+    "required_nodes": ["ShaderNodeTexBrick", "ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "rep_hard_01",
+    "difficulty": "hard",
+    "representative": true,
+    "prompt": "Corroded galvanized steel sheet with crystallized Voronoi spangle flakes (varying subtle roughness and tint), overlaid with matte reddish-brown rust streaks masked by Noise Texture, Color Ramp, and micro-pitted Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "rep_super_hard_01",
+    "difficulty": "super_hard",
+    "representative": true,
+    "prompt": "Ancient carved jade relic embedded with tarnished silver filigree: translucent deep green jade with subsurface scattering and cloudy internal Noise veins, contrasting against raised metallic silver geometric bands driven by distorted Wave and Voronoi masks, dark Ambient Occlusion grime packed into crevices, and contrasting glossy-stone vs. rough-tarnished-metal Bump and Roughness.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeTexVoronoi", "ShaderNodeTexWave", "ShaderNodeAmbientOcclusion", "ShaderNodeBump"]
+  },
+  {
+    "id": "rep_super_hard_02",
+    "difficulty": "super_hard",
+    "representative": true,
+    "prompt": "Rain-soaked cracked asphalt road with an iridescent motor-oil puddle: dark grainy aggregate stone using layered high-frequency Noise and Voronoi Bump, deep sharp dry cracks via Voronoi Distance to Edge, masked wet puddle patches with near-zero roughness and glossy Clearcoat, and rainbow thin-film oil sheen inside the puddle driven by Layer Weight or Fresnel into a multi-stop Color Ramp.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeTexVoronoi", "ShaderNodeValToRGB", "ShaderNodeBump"],
+    "required_nodes_any": ["ShaderNodeLayerWeight", "ShaderNodeFresnel"]
+  }
+]

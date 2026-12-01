@@ -1,0 +1,22 @@
+[
+  {"id": "f1_01", "query": "ShaderNodeTexVoronoi feature DISTANCE_TO_EDGE enum", "expected_sources": ["voronoi.rst", "ShaderNodeTexVoronoi.html"]},
+  {"id": "f1_02", "query": "Principled BSDF Coat Weight and Coat Roughness inputs", "expected_sources": ["principled.rst", "ShaderNodeBsdfPrincipled.html"]},
+  {"id": "f1_03", "query": "Bump node Strength Distance and Height sockets", "expected_sources": ["bump.rst", "ShaderNodeBump.html"]},
+  {"id": "f1_04", "query": "Color Ramp interpolation and elements stops ShaderNodeValToRGB", "expected_sources": ["color_ramp.rst", "ShaderNodeValToRGB.html"]},
+  {"id": "f1_05", "query": "Noise Texture fractal type roughness lacunarity detail", "expected_sources": ["noise.rst", "ShaderNodeTexNoise.html"]},
+  {"id": "f1_06", "query": "Wave Texture bands rings distortion profile", "expected_sources": ["wave.rst", "ShaderNodeTexWave.html"]},
+  {"id": "f1_07", "query": "Brick Texture mortar size mortar smoothness bias", "expected_sources": ["brick.rst", "ShaderNodeTexBrick.html"]},
+  {"id": "f1_08", "query": "Checker Texture scale two alternating colors", "expected_sources": ["checker.rst", "ShaderNodeTexChecker.html"]},
+  {"id": "f1_09", "query": "Fresnel node IOR grazing angle reflection", "expected_sources": ["fresnel.rst", "ShaderNodeFresnel.html"]},
+  {"id": "f1_10", "query": "Layer Weight facing and fresnel edge glow", "expected_sources": ["layer_weight.rst", "ShaderNodeLayerWeight.html"]},
+  {"id": "f1_11", "query": "Why does an operator poll fail in headless mode context", "expected_sources": ["info_gotchas_operators.html"]},
+  {"id": "f1_12", "query": "Blender Python crashes undo redo removing data", "expected_sources": ["info_gotchas_crashes.html"]},
+  {"id": "f1_13", "query": "Ambient Occlusion shader node distance inside only local", "expected_sources": ["ao.rst", "ShaderNodeAmbientOcclusion.html"]},
+  {"id": "f1_14", "query": "Geometry shader node pointiness normal position ShaderNodeNewGeometry", "expected_sources": ["geometry.rst", "ShaderNodeNewGeometry.html"]},
+  {"id": "f1_15", "query": "Mix Shader node blending two BSDF shaders with Fac", "expected_sources": ["mix.rst", "ShaderNodeMixShader.html"]},
+  {"id": "f1_16", "query": "Glass BSDF refraction IOR roughness distribution", "expected_sources": ["glass.rst", "ShaderNodeBsdfGlass.html"]},
+  {"id": "f1_17", "query": "Emission shader color and strength glowing light", "expected_sources": ["emission.rst", "ShaderNodeEmission.html"]},
+  {"id": "f1_18", "query": "Mapping node location rotation scale texture coordinates", "expected_sources": ["mapping.rst", "ShaderNodeMapping.html"]},
+  {"id": "f1_19", "query": "Texture Coordinate node Generated Object UV outputs", "expected_sources": ["texture_coordinate.rst", "ShaderNodeTexCoord.html"]},
+  {"id": "f1_20", "query": "Map Range node clamp from min from max to min to max", "expected_sources": ["map_range.rst", "ShaderNodeMapRange.html"]}
+]

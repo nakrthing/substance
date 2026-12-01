@@ -1,0 +1,9 @@
+# External system dependency (not installed via pip):
+#   Blender 5.3 (must be installed and available on PATH as `blender`)
+# Python version: 3.14
+
+beautifulsoup4==4.15.0
+google-genai==2.31.0
+langgraph==1.2.16
+numpy==2.5.4
+python-dotenv==1.2.4

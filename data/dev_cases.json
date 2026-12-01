@@ -1,0 +1,160 @@
+[
+  {
+    "id": "dev_easy_01",
+    "difficulty": "easy",
+    "representative": true,
+    "prompt": "Matte terracotta clay with a warm reddish-orange color and high roughness (~0.85).",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_02",
+    "difficulty": "easy",
+    "prompt": "Polished yellow gold metal with metallic 1.0 and low roughness (~0.1).",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_03",
+    "difficulty": "easy",
+    "prompt": "Clear smooth glass with index of refraction 1.5 and very low roughness.",
+    "required_nodes_any": ["ShaderNodeBsdfGlass", "ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_04",
+    "difficulty": "easy",
+    "prompt": "Glowing cyan neon emissive surface with strong emission intensity.",
+    "required_nodes_any": ["ShaderNodeEmission", "ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_05",
+    "difficulty": "easy",
+    "prompt": "Glossy crimson red car paint with a clear glossy coat layer on top.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_06",
+    "difficulty": "easy",
+    "prompt": "Satin brushed silver aluminum with metallic 1.0 and medium-low roughness (~0.25).",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_07",
+    "difficulty": "easy",
+    "prompt": "Soft matte charcoal rubber with dark gray albedo and roughness around 0.75.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_easy_08",
+    "difficulty": "easy",
+    "prompt": "Translucent emerald green jade stone with subtle subsurface scattering and smooth polish.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "dev_med_01",
+    "difficulty": "medium",
+    "representative": true,
+    "prompt": "Procedural black and white checkerboard ceramic tiles with subtle glossy finish.",
+    "required_nodes": ["ShaderNodeTexChecker"]
+  },
+  {
+    "id": "dev_med_02",
+    "difficulty": "medium",
+    "prompt": "Red clay brick wall pattern with gray mortar and subtle surface bump.",
+    "required_nodes": ["ShaderNodeTexBrick", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_med_03",
+    "difficulty": "medium",
+    "prompt": "Procedural banded wooden planks using Wave Texture and Noise Texture distortion with brown tones and bump.",
+    "required_nodes": ["ShaderNodeTexWave", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_med_04",
+    "difficulty": "medium",
+    "representative": true,
+    "prompt": "Rough volcanic basalt rock using Noise Texture driven into a Bump node and high roughness variation.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_med_05",
+    "difficulty": "medium",
+    "prompt": "Iridescent soap bubble / dichroic surface using Fresnel or Layer Weight driving a Color Ramp.",
+    "required_nodes_any": ["ShaderNodeFresnel", "ShaderNodeLayerWeight"],
+    "required_nodes": ["ShaderNodeValToRGB"]
+  },
+  {
+    "id": "dev_med_06",
+    "difficulty": "medium",
+    "prompt": "Frosted bathroom privacy glass with Noise Texture varying roughness and subtle micro-bump.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_med_07",
+    "difficulty": "medium",
+    "prompt": "Soft velvet fabric in deep royal purple using Layer Weight or Fresnel for grazing sheen and Noise micro-bump.",
+    "required_nodes_any": ["ShaderNodeLayerWeight", "ShaderNodeFresnel"],
+    "required_nodes": ["ShaderNodeTexNoise"]
+  },
+  {
+    "id": "dev_med_08",
+    "difficulty": "medium",
+    "prompt": "Cobbled stone pavers using Voronoi Texture driving Color Ramp grayscale variation and Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_med_09",
+    "difficulty": "medium",
+    "prompt": "Carbon fiber weave pattern using Checker or Brick texture with anisotropic glossy finish and fine bump.",
+    "required_nodes_any": ["ShaderNodeTexChecker", "ShaderNodeTexBrick", "ShaderNodeTexWave"],
+    "required_nodes": ["ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_01",
+    "difficulty": "hard",
+    "representative": true,
+    "prompt": "Weathered brushed copper with green verdigris patina patches driven by Noise Texture, Color Ramp, roughness variation, and Bump.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_02",
+    "difficulty": "hard",
+    "prompt": "Cracked dried desert mud using Voronoi Texture (Distance to Edge) for deep dark cracks with Bump and subtle color variation.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_03",
+    "difficulty": "hard",
+    "prompt": "Hammered dark iron with Voronoi dimple bump, metallic surface, and orange rust spots masked via Noise and Color Ramp.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_04",
+    "difficulty": "hard",
+    "prompt": "Polished white Carrara marble with dark gray wavy veins using Noise-distorted Wave Texture, Color Ramp, and low roughness.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeTexWave", "ShaderNodeValToRGB"]
+  },
+  {
+    "id": "dev_hard_05",
+    "difficulty": "hard",
+    "representative": true,
+    "prompt": "Glowing magma rock with dark cooled volcanic crust and bright orange emissive lava cracks driven by Voronoi and Noise textures with Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_06",
+    "difficulty": "hard",
+    "prompt": "Peeling blue painted steel with exposed metallic scratches using Noise and Voronoi masks, Color Ramp, contrasting roughness, and Bump.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_07",
+    "difficulty": "hard",
+    "prompt": "Moss-covered wet granite boulder with dark glossy wet stone and matte green moss patches driven by Noise Texture, Color Ramp, and Bump.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "dev_hard_08",
+    "difficulty": "hard",
+    "prompt": "Damascus folded steel blade with swirling dark and bright metallic bands using Noise-distorted Wave Texture, Color Ramp, and subtle etched bump.",
+    "required_nodes": ["ShaderNodeTexWave", "ShaderNodeTexNoise", "ShaderNodeValToRGB"]
+  }
+]
