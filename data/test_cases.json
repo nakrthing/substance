@@ -1,0 +1,161 @@
+[
+  {
+    "id": "test_easy_01",
+    "difficulty": "easy",
+    "representative": true,
+    "prompt": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "test_easy_02",
+    "difficulty": "easy",
+    "prompt": "Mirror-polished chrome steel with metallic 1.0, bright neutral silver albedo, and roughness ~0.04.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "test_easy_03",
+    "difficulty": "easy",
+    "prompt": "Warm amber honey-tinted translucent resin with subsurface scattering and smooth glossy polish.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "test_easy_04",
+    "difficulty": "easy",
+    "prompt": "Deep cobalt blue glossy enamel coating with a clear glossy coat layer and very low coat roughness.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "test_easy_05",
+    "difficulty": "easy",
+    "prompt": "Radiant magenta plasma emissive surface with strong glow intensity.",
+    "required_nodes_any": ["ShaderNodeEmission", "ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "test_easy_06",
+    "difficulty": "easy",
+    "prompt": "Satin anodized champagne titanium with metallic 1.0, pale warm silver-beige color, and roughness ~0.28.",
+    "required_nodes": ["ShaderNodeBsdfPrincipled"]
+  },
+  {
+    "id": "test_med_01",
+    "difficulty": "medium",
+    "representative": true,
+    "prompt": "Classic black and cream checkerboard vinyl floor tiles with subtle specular sheen.",
+    "required_nodes": ["ShaderNodeTexChecker"]
+  },
+  {
+    "id": "test_med_02",
+    "difficulty": "medium",
+    "prompt": "Weathered gray cinder-block masonry using Brick Texture with dark mortar lines and rough stone Bump.",
+    "required_nodes": ["ShaderNodeTexBrick", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_med_03",
+    "difficulty": "medium",
+    "prompt": "Striped zebra-wood grain using Wave Texture distorted by Noise Texture with warm tan and dark brown Color Ramp bands and fine Bump.",
+    "required_nodes": ["ShaderNodeTexWave", "ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_med_04",
+    "difficulty": "medium",
+    "prompt": "Rough porous pumice stone using multi-detail Noise Texture into Bump and high matte roughness variation.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_med_05",
+    "difficulty": "medium",
+    "prompt": "Pebbled reptile-scale leather using Voronoi Texture F1 cells driving Color Ramp dark olive tones and Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_med_06",
+    "difficulty": "medium",
+    "prompt": "Pearlescent beetle carapace shifting from emerald green to violet at grazing angles via Layer Weight or Fresnel driving a Color Ramp.",
+    "required_nodes_any": ["ShaderNodeLayerWeight", "ShaderNodeFresnel"],
+    "required_nodes": ["ShaderNodeValToRGB"]
+  },
+  {
+    "id": "test_med_07",
+    "difficulty": "medium",
+    "prompt": "Brushed concentric machined stainless steel using radial or ring Wave Texture modulating anisotropic roughness and micro-bump.",
+    "required_nodes": ["ShaderNodeTexWave", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_hard_01",
+    "difficulty": "hard",
+    "representative": true,
+    "prompt": "Oxidized brass ship porthole with dark tarnished recesses via Ambient Occlusion, warm metallic brass highlights, turquoise salt-crust spots via Noise and Color Ramp, and pitted Bump.",
+    "required_nodes": ["ShaderNodeAmbientOcclusion", "ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_hard_02",
+    "difficulty": "hard",
+    "prompt": "Shattered blue-white glacier ice with sharp internal fracture lines via Voronoi Distance to Edge, subtle Noise frost roughness variation, and icy Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_hard_03",
+    "difficulty": "hard",
+    "prompt": "Rusted corrugated iron roof with Wave Texture ridges, metallic dark gray steel, matte orange-brown corrosion patches masked by Noise and Color Ramp, and flaky Bump.",
+    "required_nodes": ["ShaderNodeTexWave", "ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_hard_04",
+    "difficulty": "hard",
+    "prompt": "Polished black Nero Marquina marble with crisp golden-white lightning veins using Noise-distorted Wave Texture, Color Ramp, and low glossy roughness.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeTexWave", "ShaderNodeValToRGB"]
+  },
+  {
+    "id": "test_hard_05",
+    "difficulty": "hard",
+    "prompt": "Charred campfire wood embers with matte blackened cracked bark via Voronoi and Noise Bump, and glowing orange-red incandescent cracks in the deepest crevices.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_hard_06",
+    "difficulty": "hard",
+    "prompt": "Flaking yellow industrial safety paint over bare scratched aluminum: sharp paint-chip masks via Voronoi and Noise, contrasting matte paint vs. glossy bare metal roughness, and chipped-edge Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_hard_07",
+    "difficulty": "hard",
+    "representative": true,
+    "prompt": "Lichen-encrusted limestone cliff face with pale beige sedimentary Noise bands, powdery yellow-green lichen colonies masked by Voronoi and Color Ramp, and gritty multi-scale Bump.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeTexVoronoi", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_super_hard_01",
+    "difficulty": "super_hard",
+    "representative": true,
+    "prompt": "Ornate Victorian cast-iron gate painted forest green with worn silver edges via Geometry Pointiness or Ambient Occlusion, dark rust blooms in recessed crevices masked by Noise and Color Ramp, granular pitted Voronoi micro-bump, and contrasting glossy paint vs. rough chalky rust.",
+    "required_nodes": ["ShaderNodeTexNoise", "ShaderNodeTexVoronoi", "ShaderNodeValToRGB", "ShaderNodeBump"],
+    "required_nodes_any": ["ShaderNodeNewGeometry", "ShaderNodeAmbientOcclusion"]
+  },
+  {
+    "id": "test_super_hard_02",
+    "difficulty": "super_hard",
+    "prompt": "Wet terracotta Mediterranean roof tiles after rain: curved Brick Texture tile rows with warm orange-red clay color variation, dark damp Ambient Occlusion grime under overlaps, glossy wet raindrop streaks via stretched Noise Texture driving low roughness and Clearcoat, and weathered clay Bump.",
+    "required_nodes": ["ShaderNodeTexBrick", "ShaderNodeAmbientOcclusion", "ShaderNodeTexNoise", "ShaderNodeBump"]
+  },
+  {
+    "id": "test_super_hard_03",
+    "difficulty": "super_hard",
+    "prompt": "Alien obsidian crystal geode: mirror-dark volcanic glass outer shell with sharp Voronoi Distance to Edge crystalline facets, glowing bioluminescent teal energy veins pulsing inside cracks via Noise-distorted Voronoi and Emission, Fresnel rim sheen, and crisp faceted Bump.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeBump"],
+    "required_nodes_any": ["ShaderNodeFresnel", "ShaderNodeLayerWeight"]
+  },
+  {
+    "id": "test_super_hard_04",
+    "difficulty": "super_hard",
+    "prompt": "Heirloom lacquered walnut wood inlaid with brass marquetry: rich dark walnut grain via Noise-distorted Wave Texture and Color Ramp, crisp geometric metallic brass inlay lines masked by Checker or Brick pattern, high-gloss Clearcoat lacquer over the wood, and subtle grain vs. seam Bump.",
+    "required_nodes": ["ShaderNodeTexWave", "ShaderNodeTexNoise", "ShaderNodeValToRGB", "ShaderNodeBump"],
+    "required_nodes_any": ["ShaderNodeTexChecker", "ShaderNodeTexBrick"]
+  },
+  {
+    "id": "test_super_hard_05",
+    "difficulty": "super_hard",
+    "prompt": "Snow-dusted frozen cobblestone street: rounded Voronoi stone pavers with multi-tone granite Noise color and deep mortar Bump, crisp white powdery snow settled in crevices and upper pockets via Ambient Occlusion and Noise masks with Color Ramp, contrasting matte fluffy snow against icy glossy wet stone roughness.",
+    "required_nodes": ["ShaderNodeTexVoronoi", "ShaderNodeTexNoise", "ShaderNodeAmbientOcclusion", "ShaderNodeValToRGB", "ShaderNodeBump"]
+  }
+]

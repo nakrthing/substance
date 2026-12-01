@@ -29,3 +29,13 @@ bin/
 
 ### Mac OS ###
 .DS_Store
+
+### Python & Project Temp Files ###
+__pycache__/
+*.py[cod]
+.venv/
+.cache/
+*.blend1
+renders/_smoke*
+renders/_verify*
+renders/_bench*
