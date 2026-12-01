@@ -1,0 +1,62 @@
+{
+  "multi_agent": {
+    "pass_rate": {
+      "k": 24,
+      "n": 25,
+      "rate": 0.96,
+      "ci_low": 0.8046,
+      "ci_high": 0.9929
+    },
+    "latency_mean_s": 37.917,
+    "latency_p95_s": 57.673,
+    "input_tokens_total": 148734,
+    "output_tokens_total": 98521,
+    "estimated_cost_total_usd": 0.962008,
+    "estimated_cost_per_task_usd": 0.03848,
+    "pricing_ref": {
+      "input": 1.5,
+      "output": 7.5,
+      "provider": "Google Gemini API",
+      "price_date": "2026-11-12"
+    }
+  },
+  "single_agent": {
+    "pass_rate": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "ci_low": 0.8668,
+      "ci_high": 1.0
+    },
+    "latency_mean_s": 20.382,
+    "latency_p95_s": 34.589,
+    "input_tokens_total": 112603,
+    "output_tokens_total": 62588,
+    "estimated_cost_total_usd": 0.638315,
+    "estimated_cost_per_task_usd": 0.025533,
+    "pricing_ref": {
+      "input": 1.5,
+      "output": 7.5,
+      "provider": "Google Gemini API",
+      "price_date": "2026-11-12"
+    }
+  },
+  "paired_comparison": {
+    "n": 25,
+    "both_pass": 24,
+    "agent_only_pass": 0,
+    "baseline_only_pass": 1,
+    "both_fail": 0,
+    "observed_diff": -0.04,
+    "ci_low": -0.12,
+    "ci_high": 0.0,
+    "n_resamples": 2000,
+    "inconclusive": true
+  },
+  "agent_failure_tests": {
+    "agent1_failure_graceful": true,
+    "agent1_trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_fail_agent1/trace.json",
+    "agent2_failure_graceful": true,
+    "agent2_trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_fail_agent2/trace.json"
+  }
+}

@@ -1,0 +1,1401 @@
+{
+  "num_questions": 25,
+  "modes": {
+    "tfidf": {
+      "hit_at_5": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_ms": 3.74,
+      "latency_p95_ms": 5.67
+    },
+    "bm25": {
+      "hit_at_5": {
+        "k": 23,
+        "n": 25,
+        "rate": 0.92,
+        "ci_low": 0.7503,
+        "ci_high": 0.9778
+      },
+      "latency_mean_ms": 0.35,
+      "latency_p95_ms": 0.54
+    },
+    "embeddings": {
+      "hit_at_5": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_ms": 104.81,
+      "latency_p95_ms": 487.11
+    },
+    "hybrid_rrf": {
+      "hit_at_5": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_ms": 15.67,
+      "latency_p95_ms": 18.2
+    }
+  },
+  "per_question": [
+    {
+      "id": "f1_01",
+      "query": "ShaderNodeTexVoronoi feature DISTANCE_TO_EDGE enum",
+      "expected": [
+        "voronoi.rst",
+        "shadernodetexvoronoi.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 0.66,
+          "top5_files": [
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexVoronoi.html",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexVoronoi.html",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.13,
+          "top5_files": [
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexVoronoi.html",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexVoronoi.html"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 17.82,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexVoronoi.html",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.0,
+          "top5_files": [
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexVoronoi.html",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_02",
+      "query": "Principled BSDF Coat Weight and Coat Roughness inputs",
+      "expected": [
+        "principled.rst",
+        "shadernodebsdfprincipled.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 3.84,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst",
+            "blender-manual/manual/render/shader_nodes/shader/hair_principled.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.34,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst",
+            "blender-manual/manual/render/shader_nodes/shader/hair_principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.71,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/hair_principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.08,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/hair_principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_03",
+      "query": "Bump node Strength Distance and Height sockets",
+      "expected": [
+        "bump.rst",
+        "shadernodebump.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.6,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/shader/background.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/textures/ies.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.41,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/color/light_falloff.rst",
+            "blender-manual/manual/render/shader_nodes/shader/volume_coefficients.rst",
+            "blender-manual/manual/render/shader_nodes/color/light_falloff.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.42,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/displacement.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeBump.html",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeBump.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 14.97,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/bump.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_04",
+      "query": "Color Ramp interpolation and elements stops ShaderNodeValToRGB",
+      "expected": [
+        "color_ramp.rst",
+        "shadernodevaltorgb.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 3.9,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.32,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.18,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeValToRGB.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 14.92,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_05",
+      "query": "Noise Texture fractal type roughness lacunarity detail",
+      "expected": [
+        "noise.rst",
+        "shadernodetexnoise.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 3.56,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.31,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.49,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.34,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst",
+            "blender-manual/manual/render/shader_nodes/textures/noise.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_06",
+      "query": "Wave Texture bands rings distortion profile",
+      "expected": [
+        "wave.rst",
+        "shadernodetexwave.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 1.33,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexWave.html",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.21,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexWave.html",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/magic.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.25,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexWave.html",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 14.9,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexWave.html",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst",
+            "blender-manual/manual/render/shader_nodes/textures/wave.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_07",
+      "query": "Brick Texture mortar size mortar smoothness bias",
+      "expected": [
+        "brick.rst",
+        "shadernodetexbrick.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 1.36,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/input/wireframe.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.22,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.22,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexBrick.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 14.94,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexBrick.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_08",
+      "query": "Checker Texture scale two alternating colors",
+      "expected": [
+        "checker.rst",
+        "shadernodetexchecker.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 1.72,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/magic.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.23,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/white_noise.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.14,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexChecker.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 14.84,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/checker.rst",
+            "blender-manual/manual/render/shader_nodes/textures/voronoi.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_09",
+      "query": "Fresnel node IOR grazing angle reflection",
+      "expected": [
+        "fresnel.rst",
+        "shadernodefresnel.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.0,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.33,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.05,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.05,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_10",
+      "query": "Layer Weight facing and fresnel edge glow",
+      "expected": [
+        "layer_weight.rst",
+        "shadernodelayerweight.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 2.99,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.29,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.18,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.02,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_11",
+      "query": "Why does an operator poll fail in headless mode context",
+      "expected": [
+        "info_gotchas_operators.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 4.56,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_quickstart.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_quickstart.html"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.42,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_quickstart.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_quickstart.html"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.11,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_quickstart.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_gotchas_operators.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.13,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_quickstart.html",
+            "blender_5_3_python_api/info_gotchas_operators.html",
+            "blender_5_3_python_api/info_gotchas_operators.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_12",
+      "query": "Blender Python crashes undo redo removing data",
+      "expected": [
+        "info_gotchas_crashes.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 1.15,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_internal_data_and_python_objects.html"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.22,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_quickstart.html"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.19,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.13,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_internal_data_and_python_objects.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_13",
+      "query": "Ambient Occlusion shader node distance inside only local",
+      "expected": [
+        "ao.rst",
+        "shadernodeambientocclusion.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.25,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.41,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 12.99,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeAmbientOcclusion.html",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.36,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/raycast.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_14",
+      "query": "Geometry shader node pointiness normal position ShaderNodeNewGeometry",
+      "expected": [
+        "geometry.rst",
+        "shadernodenewgeometry.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 4.98,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/input/light_evaluation.rst",
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/shader/ray_portal.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeNewGeometry.html"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.37,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/input/light_evaluation.rst",
+            "blender-manual/manual/render/shader_nodes/shader/ray_portal.rst",
+            "blender-manual/manual/render/shader_nodes/input/raycast.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.27,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeNewGeometry.html",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeNewGeometry.html",
+            "blender-manual/manual/render/shader_nodes/input/point_info.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.21,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/input/raycast.rst",
+            "blender-manual/manual/render/shader_nodes/input/light_evaluation.rst",
+            "blender-manual/manual/render/shader_nodes/shader/ray_portal.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_15",
+      "query": "Mix Shader node blending two BSDF shaders with Fac",
+      "expected": [
+        "mix.rst",
+        "shadernodemixshader.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.69,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/add.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.46,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/shader/add.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.58,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.46,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_16",
+      "query": "Glass BSDF refraction IOR roughness distribution",
+      "expected": [
+        "glass.rst",
+        "shadernodebsdfglass.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 1.29,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/shader/refraction.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/refraction.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.21,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/specular_bsdf.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/refraction.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.21,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/refraction.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.06,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/refraction.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_17",
+      "query": "Emission shader color and strength glowing light",
+      "expected": [
+        "emission.rst",
+        "shadernodeemission.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 4.29,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/background.rst",
+            "blender-manual/manual/render/shader_nodes/textures/ies.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/output/light.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.36,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/introduction.rst",
+            "blender-manual/manual/render/shader_nodes/output/light.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.19,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/shader/background.rst",
+            "blender-manual/manual/render/shader_nodes/output/light.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.19,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst",
+            "blender-manual/manual/render/shader_nodes/output/light.rst",
+            "blender-manual/manual/render/shader_nodes/shader/background.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_18",
+      "query": "Mapping node location rotation scale texture coordinates",
+      "expected": [
+        "mapping.rst",
+        "shadernodemapping.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.04,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/textures/magic.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/radial_tiling.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.39,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/vector/radial_tiling.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/textures/magic.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.35,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.1,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/radial_tiling.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_19",
+      "query": "Texture Coordinate node Generated Object UV outputs",
+      "expected": [
+        "texture_coordinate.rst",
+        "shadernodetexcoord.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.27,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/textures/gradient.rst",
+            "blender-manual/manual/render/shader_nodes/textures/sky.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.42,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/textures/image.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.33,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.35,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/texture_coordinate.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/input/uv_map.rst",
+            "blender-manual/manual/render/shader_nodes/textures/image.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_20",
+      "query": "Map Range node clamp from min from max to min to max",
+      "expected": [
+        "map_range.rst",
+        "shadernodemaprange.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 5.9,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeMapRange.html"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.63,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeMapRange.html"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 13.49,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 15.41,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/clamp.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeMapRange.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_21",
+      "query": "how to simulate iridescent oil slick or soap bubble rainbow sheen at shallow viewing angles",
+      "expected": [
+        "principled.rst",
+        "layer_weight.rst",
+        "fresnel.rst"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 4.39,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/shader/sheen.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.56,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/fresnel.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 470.44,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst",
+            "blender-manual/manual/render/shader_nodes/shader/sheen.rst",
+            "blender-manual/manual/render/shader_nodes/textures/magic.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 17.82,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/sheen.rst",
+            "blender-manual/manual/render/shader_nodes/input/layer_weight.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glass.rst"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_22",
+      "query": "creating cracked dried mud or cellular stone cobbles procedurally",
+      "expected": [
+        "voronoi.rst",
+        "shadernodetexvoronoi.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": false,
+          "latency_ms": 3.08,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/mix.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/output/light.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": false,
+          "latency_ms": 0.31,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/mix.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/output/light.rst",
+            "blender-manual/manual/render/shader_nodes/shader/mix.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": false,
+          "latency_ms": 449.46,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexBrick.html",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/shader/sss.rst",
+            "blender-manual/manual/render/shader_nodes/displacement/displacement.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": false,
+          "latency_ms": 17.66,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/color/mix.rst",
+            "blender-manual/manual/render/shader_nodes/textures/brick.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeTexBrick.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_23",
+      "query": "converting Kelvin temperature into warm candlelight or glowing hot metal color",
+      "expected": [
+        "blackbody.rst",
+        "shadernodeblackbody.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 4.51,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/volume_principled.rst",
+            "blender-manual/manual/render/shader_nodes/input/volume_info.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/transform.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glossy.rst",
+            "blender-manual/manual/render/shader_nodes/color/blackbody.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": false,
+          "latency_ms": 0.42,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/shader/volume_principled.rst",
+            "blender-manual/manual/render/shader_nodes/input/volume_info.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/transform.rst",
+            "blender-manual/manual/render/shader_nodes/shader/glossy.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 382.63,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/color/blackbody.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/input/volume_info.rst",
+            "blender-manual/manual/render/shader_nodes/color/wavelength.rst",
+            "blender-manual/manual/render/shader_nodes/shader/emission.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 16.19,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/volume_info.rst",
+            "blender-manual/manual/render/shader_nodes/color/color_ramp.rst",
+            "blender-manual/manual/render/shader_nodes/color/blackbody.rst",
+            "blender-manual/manual/render/shader_nodes/shader/volume_principled.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeBlackbody.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_24",
+      "query": "darkening tight crevices and recessed corners automatically for dirt buildup",
+      "expected": [
+        "ao.rst",
+        "shadernodeambientocclusion.html",
+        "geometry.rst"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 3.57,
+          "top5_files": [
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeBsdfPrincipled.html",
+            "blender-manual/manual/render/shader_nodes/shader/hair_principled.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/color/mix.rst"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.38,
+          "top5_files": [
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeBsdfPrincipled.html",
+            "blender-manual/manual/render/shader_nodes/utilities/math/math.rst",
+            "blender-manual/manual/render/shader_nodes/input/geometry.rst",
+            "blender-manual/manual/render/shader_nodes/shader/sss.rst",
+            "blender-manual/manual/render/shader_nodes/shader/hair_principled.rst"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 556.18,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/color/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/bevel.rst",
+            "blender-manual/manual/render/shader_nodes/shader/principled.rst"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 18.29,
+          "top5_files": [
+            "blender-manual/manual/render/shader_nodes/input/ao.rst",
+            "blender-manual/manual/render/shader_nodes/color/mix.rst",
+            "blender-manual/manual/render/shader_nodes/input/bevel.rst",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeAmbientOcclusion.html",
+            "blender_5_3_python_api/ShaderNode/bpy.types.ShaderNodeBsdfPrincipled.html"
+          ]
+        }
+      }
+    },
+    {
+      "id": "f1_25",
+      "query": "avoiding stale python object references after deleting datablocks in a script",
+      "expected": [
+        "info_gotchas_crashes.html",
+        "info_gotchas_internal_data_and_python_objects.html"
+      ],
+      "results": {
+        "tfidf": {
+          "hit_at_5": true,
+          "latency_ms": 4.46,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_internal_data_and_python_objects.html",
+            "blender-manual/manual/render/shader_nodes/utilities/vector/mapping.rst",
+            "blender-manual/manual/render/shader_nodes/utilities/math/map_range.rst",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html"
+          ]
+        },
+        "bm25": {
+          "hit_at_5": true,
+          "latency_ms": 0.44,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_internal_data_and_python_objects.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_file_paths_and_encoding.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html"
+          ]
+        },
+        "embeddings": {
+          "hit_at_5": true,
+          "latency_ms": 491.28,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_internal_data_and_python_objects.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html"
+          ]
+        },
+        "hybrid_rrf": {
+          "hit_at_5": true,
+          "latency_ms": 19.25,
+          "top5_files": [
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_internal_data_and_python_objects.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html",
+            "blender_5_3_python_api/info_gotchas_crashes.html"
+          ]
+        }
+      }
+    }
+  ]
+}

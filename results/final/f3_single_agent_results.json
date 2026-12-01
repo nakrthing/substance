@@ -1,0 +1,884 @@
+[
+  {
+    "id": "test_easy_01",
+    "difficulty": "easy",
+    "prompt": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+    "elapsed_s": 15.044,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3728,
+    "output_tokens": 1242,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_01/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render shows a muted sage-green ceramic with a soft, chalky diffuse finish, high roughness (~0.88) with no sharp specular highlights, and subtle micro-texture.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_01/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_01/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 85.42,
+        "std_rgb": 39.04
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_easy_02",
+    "difficulty": "easy",
+    "prompt": "Mirror-polished chrome steel with metallic 1.0, bright neutral silver albedo, and roughness ~0.04.",
+    "elapsed_s": 11.081,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3402,
+    "output_tokens": 922,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_02/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The rendered ShaderBall shows a mirror-polished chrome steel material with Metallic 1.0, bright neutral silver albedo (~0.915), and roughness ~0.04, producing crisp specular highlights and clean reflections.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_02/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_02/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 51.14,
+        "std_rgb": 14.72
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_easy_03",
+    "difficulty": "easy",
+    "prompt": "Warm amber honey-tinted translucent resin with subsurface scattering and smooth glossy polish.",
+    "elapsed_s": 21.913,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 3809,
+    "output_tokens": 2503,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_03/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_03/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_03/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_03/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 35.55,
+        "std_rgb": 25.07
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_easy_04",
+    "difficulty": "easy",
+    "prompt": "Deep cobalt blue glossy enamel coating with a clear glossy coat layer and very low coat roughness.",
+    "elapsed_s": 21.213,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3585,
+    "output_tokens": 1125,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_04/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The rendered ShaderBall displays a rich, deep cobalt blue glossy enamel with subtle tonal and roughness variation, topped by a crisp, clear glossy coat layer (Coat Weight = 1.0, Coat Roughness = 0.02) that produces sharp specular reflections.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_04/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_04/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 38.6,
+        "std_rgb": 33.51
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_easy_05",
+    "difficulty": "easy",
+    "prompt": "Radiant magenta plasma emissive surface with strong glow intensity.",
+    "elapsed_s": 15.84,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4319,
+    "output_tokens": 1836,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_05/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The shader produces a radiant magenta plasma emissive surface with strong glow intensity, swirling 3D plasma filaments, deep violet/magenta contrast, and bright white-hot cores.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_05/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_05/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 227.7,
+        "std_rgb": 35.32
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_easy_06",
+    "difficulty": "easy",
+    "prompt": "Satin anodized champagne titanium with metallic 1.0, pale warm silver-beige color, and roughness ~0.28.",
+    "elapsed_s": 11.454,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3590,
+    "output_tokens": 1073,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_06/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render accurately depicts a satin anodized champagne titanium material with metallic 1.0, a pale warm silver-beige tint, and a smooth satin specular response around 0.28 roughness with subtle micro-grain.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_06/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_easy_06/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 59.05,
+        "std_rgb": 36.4
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_01",
+    "difficulty": "medium",
+    "prompt": "Classic black and cream checkerboard vinyl floor tiles with subtle specular sheen.",
+    "elapsed_s": 19.198,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4268,
+    "output_tokens": 1763,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_01/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The rendered ShaderBall displays a classic black and cream checkerboard vinyl tile pattern with aligned recessed seams, subtle micro-texture, and a realistic low-to-medium specular sheen.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_01/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_01/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 64.07,
+        "std_rgb": 52.47
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_02",
+    "difficulty": "medium",
+    "prompt": "Weathered gray cinder-block masonry using Brick Texture with dark mortar lines and rough stone Bump.",
+    "elapsed_s": 17.479,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4730,
+    "output_tokens": 2215,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_02/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The shader renders a convincing weathered gray cinder-block masonry material using a Brick Texture with staggered gray blocks, dark recessed mortar lines, porous concrete/stone bump, and ambient occlusion weathering.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_02/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_02/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 48.5,
+        "std_rgb": 30.24
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_03",
+    "difficulty": "medium",
+    "prompt": "Striped zebra-wood grain using Wave Texture distorted by Noise Texture with warm tan and dark brown Color Ramp bands and fine Bump.",
+    "elapsed_s": 15.102,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3939,
+    "output_tokens": 1467,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_03/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The rendered ShaderBall displays a realistic striped zebra-wood grain with organic waviness from the Noise-distorted Wave Texture, warm tan and dark brown Color Ramp bands, subtle satin roughness variation, and fine surface bump.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_03/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_03/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 47.08,
+        "std_rgb": 35.34
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_04",
+    "difficulty": "medium",
+    "prompt": "Rough porous pumice stone using multi-detail Noise Texture into Bump and high matte roughness variation.",
+    "elapsed_s": 13.17,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3782,
+    "output_tokens": 1307,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_04/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render shows a rough, matte, pale grey-beige pumice stone with multi-detail porous surface relief from the Noise Texture driving both the Bump node and high matte Roughness variation (0.75-0.98).",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_04/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_04/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 91.83,
+        "std_rgb": 39.91
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_05",
+    "difficulty": "medium",
+    "prompt": "Pebbled reptile-scale leather using Voronoi Texture F1 cells driving Color Ramp dark olive tones and Bump.",
+    "elapsed_s": 23.778,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 4378,
+    "output_tokens": 3449,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_05/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_05/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_05/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_05/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 25.67,
+        "std_rgb": 18.42
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_06",
+    "difficulty": "medium",
+    "prompt": "Pearlescent beetle carapace shifting from emerald green to violet at grazing angles via Layer Weight or Fresnel driving a Color Ramp.",
+    "elapsed_s": 23.578,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 4099,
+    "output_tokens": 2987,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_06/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_06/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_06/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_06/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 47.88,
+        "std_rgb": 24.29
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_med_07",
+    "difficulty": "medium",
+    "prompt": "Brushed concentric machined stainless steel using radial or ring Wave Texture modulating anisotropic roughness and micro-bump.",
+    "elapsed_s": 16.259,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 3928,
+    "output_tokens": 1470,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_07/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The shader produces realistic brushed concentric machined stainless steel with a clear radial anisotropic highlight, concentric ring Wave Texture + fine Noise Texture modulating both roughness (0.12-0.28) and subtle micro-bump grooves.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_07/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_med_07/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 53.3,
+        "std_rgb": 31.67
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_01",
+    "difficulty": "hard",
+    "prompt": "Oxidized brass ship porthole with dark tarnished recesses via Ambient Occlusion, warm metallic brass highlights, turquoise salt-crust spots via Noise and Color Ramp, and pitted Bump.",
+    "elapsed_s": 15.313,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4676,
+    "output_tokens": 2096,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_01/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The oxidized brass material shows warm metallic brass highlights, dark tarnished brown-bronze recesses driven by Ambient Occlusion, matte turquoise salt-crust spots via Noise and Color Ramp, and pitted surface bump.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_01/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_01/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 42.63,
+        "std_rgb": 36.68
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_02",
+    "difficulty": "hard",
+    "prompt": "Shattered blue-white glacier ice with sharp internal fracture lines via Voronoi Distance to Edge, subtle Noise frost roughness variation, and icy Bump.",
+    "elapsed_s": 22.957,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 4170,
+    "output_tokens": 3003,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_02/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_02/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_02/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_02/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 62.54,
+        "std_rgb": 24.28
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_03",
+    "difficulty": "hard",
+    "prompt": "Rusted corrugated iron roof with Wave Texture ridges, metallic dark gray steel, matte orange-brown corrosion patches masked by Noise and Color Ramp, and flaky Bump.",
+    "elapsed_s": 18.76,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4845,
+    "output_tokens": 2283,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_03/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render successfully depicts a rusted corrugated iron roof material with clear Wave Texture ridges, metallic dark gray steel, matte orange-brown corrosion patches masked by Noise and Color Ramp, and flaky surface bump.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_03/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_03/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 29.07,
+        "std_rgb": 22.84
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_04",
+    "difficulty": "hard",
+    "prompt": "Polished black Nero Marquina marble with crisp golden-white lightning veins using Noise-distorted Wave Texture, Color Ramp, and low glossy roughness.",
+    "elapsed_s": 14.682,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4164,
+    "output_tokens": 1639,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_04/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render shows a polished black Nero Marquina marble with a deep charcoal-black base, crisp golden-white lightning veins driven by a Noise-distorted Wave Texture and sharp ColorRamp, and a glossy low-roughness finish with subtle micro-bump.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_04/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_04/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 28.75,
+        "std_rgb": 29.75
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_05",
+    "difficulty": "hard",
+    "prompt": "Charred campfire wood embers with matte blackened cracked bark via Voronoi and Noise Bump, and glowing orange-red incandescent cracks in the deepest crevices.",
+    "elapsed_s": 35.646,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 5395,
+    "output_tokens": 5478,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_05/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_05/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_05/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_05/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 59.03,
+        "std_rgb": 65.73
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_06",
+    "difficulty": "hard",
+    "prompt": "Flaking yellow industrial safety paint over bare scratched aluminum: sharp paint-chip masks via Voronoi and Noise, contrasting matte paint vs. glossy bare metal roughness, and chipped-edge Bump.",
+    "elapsed_s": 24.021,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 5466,
+    "output_tokens": 2900,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_06/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The shader accurately depicts flaking yellow industrial safety paint over bare scratched aluminum. The Voronoi + Noise chip mask produces sharp, organic paint-chip edges with clear chipped-edge bump relief, and there is strong material contrast between the matte dielectric yellow paint and the glossy, scratched metallic aluminum underneath.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_06/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_06/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 75.99,
+        "std_rgb": 55.1
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_hard_07",
+    "difficulty": "hard",
+    "prompt": "Lichen-encrusted limestone cliff face with pale beige sedimentary Noise bands, powdery yellow-green lichen colonies masked by Voronoi and Color Ramp, and gritty multi-scale Bump.",
+    "elapsed_s": 18.091,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 5007,
+    "output_tokens": 2471,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_07/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render satisfies all aspects of the request: pale beige sedimentary limestone bands from Z-compressed Noise, organic powdery yellow-green lichen colonies masked by distorted Voronoi and Color Ramp, non-uniform roughness, and gritty multi-scale Bump.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_07/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_hard_07/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 96.23,
+        "std_rgb": 41.9
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_super_hard_01",
+    "difficulty": "super_hard",
+    "prompt": "Ornate Victorian cast-iron gate painted forest green with worn silver edges via Geometry Pointiness or Ambient Occlusion, dark rust blooms in recessed crevices masked by Noise and Color Ramp, granular pitted Voronoi micro-bump, and contrasting glossy paint vs. rough chalky rust.",
+    "elapsed_s": 37.099,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 5311,
+    "output_tokens": 5424,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_01/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_01/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_01/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_01/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 69.45,
+        "std_rgb": 39.68
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_super_hard_02",
+    "difficulty": "super_hard",
+    "prompt": "Wet terracotta Mediterranean roof tiles after rain: curved Brick Texture tile rows with warm orange-red clay color variation, dark damp Ambient Occlusion grime under overlaps, glossy wet raindrop streaks via stretched Noise Texture driving low roughness and Clearcoat, and weathered clay Bump.",
+    "elapsed_s": 21.488,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 5390,
+    "output_tokens": 2839,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_02/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render satisfies all aspects of the request: curved terracotta tile rows with warm orange-red clay variation, dark damp ambient occlusion grime in crevices and overlaps, glossy wet raindrop streaks driving low roughness and clearcoat, and weathered clay bump.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_02/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_02/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 44.98,
+        "std_rgb": 36.71
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_super_hard_03",
+    "difficulty": "super_hard",
+    "prompt": "Alien obsidian crystal geode: mirror-dark volcanic glass outer shell with sharp Voronoi Distance to Edge crystalline facets, glowing bioluminescent teal energy veins pulsing inside cracks via Noise-distorted Voronoi and Emission, Fresnel rim sheen, and crisp faceted Bump.",
+    "elapsed_s": 15.83,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 4731,
+    "output_tokens": 2169,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_03/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render accurately captures an alien obsidian crystal geode: a mirror-dark volcanic glass shell with glossy specular highlights, subtle teal Fresnel rim sheen, crisp Voronoi Distance to Edge faceted bump, and glowing bioluminescent teal energy veins pulsing along Noise-distorted Voronoi cracks.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_03/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_03/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 89.25,
+        "std_rgb": 82.82
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_super_hard_04",
+    "difficulty": "super_hard",
+    "prompt": "Heirloom lacquered walnut wood inlaid with brass marquetry: rich dark walnut grain via Noise-distorted Wave Texture and Color Ramp, crisp geometric metallic brass inlay lines masked by Checker or Brick pattern, high-gloss Clearcoat lacquer over the wood, and subtle grain vs. seam Bump.",
+    "elapsed_s": 30.363,
+    "steps": 2,
+    "iterations": 2,
+    "input_tokens": 5190,
+    "output_tokens": 4808,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_04/iter_1.png",
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_04/iter_2.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": null,
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_04/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_04/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": false,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 34.15,
+        "std_rgb": 25.31
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  },
+  {
+    "id": "test_super_hard_05",
+    "difficulty": "super_hard",
+    "prompt": "Snow-dusted frozen cobblestone street: rounded Voronoi stone pavers with multi-tone granite Noise color and deep mortar Bump, crisp white powdery snow settled in crevices and upper pockets via Ambient Occlusion and Noise masks with Color Ramp, contrasting matte fluffy snow against icy glossy wet stone roughness.",
+    "elapsed_s": 30.182,
+    "steps": 1,
+    "iterations": 1,
+    "input_tokens": 6701,
+    "output_tokens": 4119,
+    "render_paths": [
+      "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_05/iter_1.png"
+    ],
+    "last_error": null,
+    "agent_failed": null,
+    "critique": "The render successfully captures the snow-dusted frozen cobblestone street: rounded Voronoi stone pavers with multi-tone granite noise and per-stone tinting, deep mortar bump, and crisp white powdery snow settled in crevices and upper pockets via Ambient Occlusion, Z-normal, and Noise masks, with clear contrast between matte snow roughness and icy glossy wet stone.",
+    "fault_injected": false,
+    "plan_count": 1,
+    "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_05/shader.py",
+    "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_f3_single_test_super_hard_05/trace.json",
+    "grade": {
+      "programmatic_pass": true,
+      "agent2_passed": true,
+      "render_ok": true,
+      "png_ok": true,
+      "png_stats": {
+        "visible_pixels": 35782,
+        "mean_rgb": 64.22,
+        "std_rgb": 46.41
+      },
+      "assigned_ok": true,
+      "nodes_ok": true,
+      "missing_nodes": [],
+      "required_any_ok": true
+    }
+  }
+]

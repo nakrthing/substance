@@ -1,0 +1,144 @@
+{
+  "model": "gemini-4-hydrogen",
+  "agent": {
+    "pass_rate": {
+      "k": 24,
+      "n": 25,
+      "rate": 0.96,
+      "ci_low": 0.8046,
+      "ci_high": 0.9929
+    },
+    "latency_mean_s": 37.917,
+    "latency_p95_s": 57.673,
+    "input_tokens_total": 148734,
+    "output_tokens_total": 98521,
+    "estimated_cost_total_usd": 0.962008,
+    "estimated_cost_per_task_usd": 0.03848,
+    "pricing_ref": {
+      "input": 1.5,
+      "output": 7.5,
+      "provider": "Google Gemini API",
+      "price_date": "2026-11-12"
+    }
+  },
+  "baseline": {
+    "pass_rate": {
+      "k": 25,
+      "n": 25,
+      "rate": 1.0,
+      "ci_low": 0.8668,
+      "ci_high": 1.0
+    },
+    "latency_mean_s": 11.811,
+    "latency_p95_s": 19.565,
+    "input_tokens_total": 3934,
+    "output_tokens_total": 36186,
+    "estimated_cost_total_usd": 0.277296,
+    "estimated_cost_per_task_usd": 0.011092,
+    "pricing_ref": {
+      "input": 1.5,
+      "output": 7.5,
+      "provider": "Google Gemini API",
+      "price_date": "2026-11-12"
+    }
+  },
+  "paired_comparison": {
+    "n": 25,
+    "both_pass": 24,
+    "agent_only_pass": 0,
+    "baseline_only_pass": 1,
+    "both_fail": 0,
+    "observed_diff": -0.04,
+    "ci_low": -0.12,
+    "ci_high": 0.0,
+    "n_resamples": 2000,
+    "inconclusive": true
+  },
+  "repeats": {
+    "representative_case_ids": [
+      "test_easy_01",
+      "test_med_01",
+      "test_hard_01",
+      "test_hard_07",
+      "test_super_hard_01"
+    ],
+    "num_extra_repeats_per_system": 10,
+    "per_case_3run_spread": [
+      {
+        "case_id": "test_easy_01",
+        "agent_passes_of_3": 3,
+        "baseline_passes_of_3": 3,
+        "agent_latency_s": {
+          "min": 15.05,
+          "max": 19.74,
+          "std": 1.94
+        },
+        "baseline_latency_s": {
+          "min": 6.33,
+          "max": 7.19,
+          "std": 0.4
+        }
+      },
+      {
+        "case_id": "test_med_01",
+        "agent_passes_of_3": 3,
+        "baseline_passes_of_3": 3,
+        "agent_latency_s": {
+          "min": 40.37,
+          "max": 51.6,
+          "std": 4.75
+        },
+        "baseline_latency_s": {
+          "min": 7.36,
+          "max": 12.6,
+          "std": 2.14
+        }
+      },
+      {
+        "case_id": "test_hard_01",
+        "agent_passes_of_3": 3,
+        "baseline_passes_of_3": 3,
+        "agent_latency_s": {
+          "min": 22.38,
+          "max": 46.94,
+          "std": 10.08
+        },
+        "baseline_latency_s": {
+          "min": 13.64,
+          "max": 16.1,
+          "std": 1.07
+        }
+      },
+      {
+        "case_id": "test_hard_07",
+        "agent_passes_of_3": 3,
+        "baseline_passes_of_3": 3,
+        "agent_latency_s": {
+          "min": 45.71,
+          "max": 49.26,
+          "std": 1.55
+        },
+        "baseline_latency_s": {
+          "min": 15.81,
+          "max": 17.49,
+          "std": 0.68
+        }
+      },
+      {
+        "case_id": "test_super_hard_01",
+        "agent_passes_of_3": 3,
+        "baseline_passes_of_3": 3,
+        "agent_latency_s": {
+          "min": 24.6,
+          "max": 50.05,
+          "std": 11.68
+        },
+        "baseline_latency_s": {
+          "min": 14.6,
+          "max": 15.35,
+          "std": 0.31
+        }
+      }
+    ]
+  }
+}

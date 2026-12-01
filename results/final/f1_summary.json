@@ -1,0 +1,104 @@
+{
+  "retrieval_benchmark": {
+    "tfidf": {
+      "hit_at_5": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_ms": 3.74,
+      "latency_p95_ms": 5.67
+    },
+    "bm25": {
+      "hit_at_5": {
+        "k": 23,
+        "n": 25,
+        "rate": 0.92,
+        "ci_low": 0.7503,
+        "ci_high": 0.9778
+      },
+      "latency_mean_ms": 0.35,
+      "latency_p95_ms": 0.54
+    },
+    "embeddings": {
+      "hit_at_5": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_ms": 104.81,
+      "latency_p95_ms": 487.11
+    },
+    "hybrid_rrf": {
+      "hit_at_5": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_ms": 15.67,
+      "latency_p95_ms": 18.2
+    }
+  },
+  "rag_ablation": {
+    "with_rag": {
+      "pass_rate": {
+        "k": 24,
+        "n": 25,
+        "rate": 0.96,
+        "ci_low": 0.8046,
+        "ci_high": 0.9929
+      },
+      "latency_mean_s": 37.917,
+      "latency_p95_s": 57.673,
+      "input_tokens_total": 148734,
+      "output_tokens_total": 98521,
+      "estimated_cost_total_usd": 0.962008,
+      "estimated_cost_per_task_usd": 0.03848,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "without_rag": {
+      "pass_rate": {
+        "k": 25,
+        "n": 25,
+        "rate": 1.0,
+        "ci_low": 0.8668,
+        "ci_high": 1.0
+      },
+      "latency_mean_s": 36.422,
+      "latency_p95_s": 53.095,
+      "input_tokens_total": 135169,
+      "output_tokens_total": 86404,
+      "estimated_cost_total_usd": 0.850784,
+      "estimated_cost_per_task_usd": 0.034031,
+      "pricing_ref": {
+        "input": 1.5,
+        "output": 7.5,
+        "provider": "Google Gemini API",
+        "price_date": "2026-11-12"
+      }
+    },
+    "paired_comparison": {
+      "n": 25,
+      "both_pass": 24,
+      "agent_only_pass": 0,
+      "baseline_only_pass": 1,
+      "both_fail": 0,
+      "observed_diff": -0.04,
+      "ci_low": -0.12,
+      "ci_high": 0.0,
+      "n_resamples": 2000,
+      "inconclusive": true
+    }
+  }
+}

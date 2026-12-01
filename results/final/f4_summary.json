@@ -1,0 +1,112 @@
+{
+  "with_plan": {
+    "pass_rate": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "ci_low": 0.7961,
+      "ci_high": 1.0
+    },
+    "latency_mean_s": 29.623,
+    "latency_p95_s": 44.054,
+    "input_tokens_total": 67504,
+    "output_tokens_total": 39851,
+    "estimated_cost_total_usd": 0.400138,
+    "estimated_cost_per_task_usd": 0.026676,
+    "pricing_ref": {
+      "input": 1.5,
+      "output": 7.5,
+      "provider": "Google Gemini API",
+      "price_date": "2026-11-12"
+    }
+  },
+  "without_plan": {
+    "pass_rate": {
+      "k": 15,
+      "n": 15,
+      "rate": 1.0,
+      "ci_low": 0.7961,
+      "ci_high": 1.0
+    },
+    "latency_mean_s": 24.079,
+    "latency_p95_s": 36.729,
+    "input_tokens_total": 53808,
+    "output_tokens_total": 32316,
+    "estimated_cost_total_usd": 0.323082,
+    "estimated_cost_per_task_usd": 0.021539,
+    "pricing_ref": {
+      "input": 1.5,
+      "output": 7.5,
+      "provider": "Google Gemini API",
+      "price_date": "2026-11-12"
+    }
+  },
+  "by_fault_type": {
+    "tool_failure": {
+      "with_plan_pass": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655,
+        "ci_high": 1.0
+      },
+      "without_plan_pass": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655,
+        "ci_high": 1.0
+      }
+    },
+    "timeout": {
+      "with_plan_pass": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655,
+        "ci_high": 1.0
+      },
+      "without_plan_pass": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655,
+        "ci_high": 1.0
+      }
+    },
+    "bad_data": {
+      "with_plan_pass": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655,
+        "ci_high": 1.0
+      },
+      "without_plan_pass": {
+        "k": 5,
+        "n": 5,
+        "rate": 1.0,
+        "ci_low": 0.5655,
+        "ci_high": 1.0
+      }
+    }
+  },
+  "paired_comparison": {
+    "n": 15,
+    "both_pass": 15,
+    "agent_only_pass": 0,
+    "baseline_only_pass": 0,
+    "both_fail": 0,
+    "observed_diff": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "n_resamples": 2000,
+    "inconclusive": true
+  },
+  "recovered_trace_examples": [
+    "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_tool_failure_test_easy_01/trace.json",
+    "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_tool_failure_test_easy_02/trace.json",
+    "/Users/momeen/Desktop/projects/substance/renders/final_f4_plan_tool_failure_test_easy_03/trace.json"
+  ],
+  "unrecovered_trace_examples": []
+}

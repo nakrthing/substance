@@ -1,0 +1,697 @@
+[
+  {
+    "case_id": "test_easy_01",
+    "repeat": 2,
+    "agent": {
+      "id": "test_easy_01",
+      "difficulty": "easy",
+      "prompt": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+      "elapsed_s": 19.74,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 2435,
+      "output_tokens": 1875,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_easy_01/iter_1.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The render accurately captures a matte, chalky sage-green ceramic with a soft diffuse finish and high roughness.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_easy_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_easy_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 76.7,
+          "std_rgb": 37.06
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_easy_01",
+      "difficulty": "easy",
+      "prompt": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+      "elapsed_s": 7.192,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 148,
+      "output_tokens": 998,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_easy_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_easy_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 84.49,
+          "std_rgb": 38.85
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_easy_01",
+    "repeat": 3,
+    "agent": {
+      "id": "test_easy_01",
+      "difficulty": "easy",
+      "prompt": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+      "elapsed_s": 18.099,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 2433,
+      "output_tokens": 1353,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_easy_01/iter_1.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The render accurately captures a matte, chalky sage-green ceramic with a soft diffuse finish and high roughness.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_easy_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_easy_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 87.16,
+          "std_rgb": 39.43
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_easy_01",
+      "difficulty": "easy",
+      "prompt": "Matte chalky sage-green ceramic with soft diffuse finish and high roughness (~0.88).",
+      "elapsed_s": 6.335,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 148,
+      "output_tokens": 1006,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_easy_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_easy_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 88.48,
+          "std_rgb": 39.76
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_med_01",
+    "repeat": 2,
+    "agent": {
+      "id": "test_med_01",
+      "difficulty": "medium",
+      "prompt": "Classic black and cream checkerboard vinyl floor tiles with subtle specular sheen.",
+      "elapsed_s": 51.596,
+      "steps": 2,
+      "iterations": 1,
+      "input_tokens": 6798,
+      "output_tokens": 7127,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_med_01/iter_1.png",
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_med_01/iter_2.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The black and cream checkerboard pattern, subtle tile seams, and soft specular sheen accurately match the vinyl floor tile prompt.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_med_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_med_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 65.28,
+          "std_rgb": 51.1
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_med_01",
+      "difficulty": "medium",
+      "prompt": "Classic black and cream checkerboard vinyl floor tiles with subtle specular sheen.",
+      "elapsed_s": 7.36,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 140,
+      "output_tokens": 818,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_med_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_med_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 65.34,
+          "std_rgb": 55.0
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_med_01",
+    "repeat": 3,
+    "agent": {
+      "id": "test_med_01",
+      "difficulty": "medium",
+      "prompt": "Classic black and cream checkerboard vinyl floor tiles with subtle specular sheen.",
+      "elapsed_s": 43.372,
+      "steps": 2,
+      "iterations": 0,
+      "input_tokens": 3735,
+      "output_tokens": 2187,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_med_01/iter_1.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The render accurately captures the classic black and cream checkerboard pattern with a subtle, realistic vinyl specular sheen.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_med_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_med_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 59.3,
+          "std_rgb": 47.52
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_med_01",
+      "difficulty": "medium",
+      "prompt": "Classic black and cream checkerboard vinyl floor tiles with subtle specular sheen.",
+      "elapsed_s": 12.6,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 140,
+      "output_tokens": 864,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_med_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_med_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 73.57,
+          "std_rgb": 52.55
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_hard_01",
+    "repeat": 2,
+    "agent": {
+      "id": "test_hard_01",
+      "difficulty": "hard",
+      "prompt": "Oxidized brass ship porthole with dark tarnished recesses via Ambient Occlusion, warm metallic brass highlights, turquoise salt-crust spots via Noise and Color Ramp, and pitted Bump.",
+      "elapsed_s": 46.936,
+      "steps": 2,
+      "iterations": 1,
+      "input_tokens": 7069,
+      "output_tokens": 4855,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_01/iter_1.png",
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_01/iter_2.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The render satisfies the prompt, showing warm metallic brass highlights, dark tarnished recesses, turquoise salt-crust spots, and pitted bump detail.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 46.15,
+          "std_rgb": 36.48
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_hard_01",
+      "difficulty": "hard",
+      "prompt": "Oxidized brass ship porthole with dark tarnished recesses via Ambient Occlusion, warm metallic brass highlights, turquoise salt-crust spots via Noise and Color Ramp, and pitted Bump.",
+      "elapsed_s": 16.102,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 163,
+      "output_tokens": 2031,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_hard_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_hard_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 47.09,
+          "std_rgb": 40.28
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_hard_01",
+    "repeat": 3,
+    "agent": {
+      "id": "test_hard_01",
+      "difficulty": "hard",
+      "prompt": "Oxidized brass ship porthole with dark tarnished recesses via Ambient Occlusion, warm metallic brass highlights, turquoise salt-crust spots via Noise and Color Ramp, and pitted Bump.",
+      "elapsed_s": 22.376,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 2530,
+      "output_tokens": 2240,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_01/iter_1.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "Good match: warm metallic brass highlights, dark tarnished AO recesses, and turquoise salt-crust spots are all clearly present.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 37.33,
+          "std_rgb": 32.53
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_hard_01",
+      "difficulty": "hard",
+      "prompt": "Oxidized brass ship porthole with dark tarnished recesses via Ambient Occlusion, warm metallic brass highlights, turquoise salt-crust spots via Noise and Color Ramp, and pitted Bump.",
+      "elapsed_s": 13.644,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 163,
+      "output_tokens": 1688,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_hard_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_hard_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 44.02,
+          "std_rgb": 38.71
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_hard_07",
+    "repeat": 2,
+    "agent": {
+      "id": "test_hard_07",
+      "difficulty": "hard",
+      "prompt": "Lichen-encrusted limestone cliff face with pale beige sedimentary Noise bands, powdery yellow-green lichen colonies masked by Voronoi and Color Ramp, and gritty multi-scale Bump.",
+      "elapsed_s": 49.262,
+      "steps": 2,
+      "iterations": 1,
+      "input_tokens": 7104,
+      "output_tokens": 5690,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_07/iter_1.png",
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_07/iter_2.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The render accurately captures the pale beige sedimentary bands, scattered yellow-green lichen colonies, and gritty surface bump.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_07/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_hard_07/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 95.57,
+          "std_rgb": 40.22
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_hard_07",
+      "difficulty": "hard",
+      "prompt": "Lichen-encrusted limestone cliff face with pale beige sedimentary Noise bands, powdery yellow-green lichen colonies masked by Voronoi and Color Ramp, and gritty multi-scale Bump.",
+      "elapsed_s": 16.671,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 162,
+      "output_tokens": 2144,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_hard_07/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_hard_07/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 98.51,
+          "std_rgb": 41.56
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_hard_07",
+    "repeat": 3,
+    "agent": {
+      "id": "test_hard_07",
+      "difficulty": "hard",
+      "prompt": "Lichen-encrusted limestone cliff face with pale beige sedimentary Noise bands, powdery yellow-green lichen colonies masked by Voronoi and Color Ramp, and gritty multi-scale Bump.",
+      "elapsed_s": 45.707,
+      "steps": 2,
+      "iterations": 1,
+      "input_tokens": 6846,
+      "output_tokens": 4583,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_07/iter_1.png",
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_07/iter_2.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The material accurately captures the pale beige sedimentary limestone with subtle banding, realistic yellow-green lichen colonies, and a convincing gritty multi-scale bump.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_07/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_hard_07/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 76.42,
+          "std_rgb": 35.63
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_hard_07",
+      "difficulty": "hard",
+      "prompt": "Lichen-encrusted limestone cliff face with pale beige sedimentary Noise bands, powdery yellow-green lichen colonies masked by Voronoi and Color Ramp, and gritty multi-scale Bump.",
+      "elapsed_s": 15.815,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 162,
+      "output_tokens": 2089,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_hard_07/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_hard_07/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 100.69,
+          "std_rgb": 42.68
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_super_hard_01",
+    "repeat": 2,
+    "agent": {
+      "id": "test_super_hard_01",
+      "difficulty": "super_hard",
+      "prompt": "Ornate Victorian cast-iron gate painted forest green with worn silver edges via Geometry Pointiness or Ambient Occlusion, dark rust blooms in recessed crevices masked by Noise and Color Ramp, granular pitted Voronoi micro-bump, and contrasting glossy paint vs. rough chalky rust.",
+      "elapsed_s": 24.598,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 2545,
+      "output_tokens": 2410,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_super_hard_01/iter_1.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "The material accurately captures the glossy forest green paint, pitted cast-iron micro-bump, worn silver edges, and rough dark rust in recessed crevices.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_super_hard_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_agent_test_super_hard_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": true,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 25.57,
+          "std_rgb": 20.3
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_super_hard_01",
+      "difficulty": "super_hard",
+      "prompt": "Ornate Victorian cast-iron gate painted forest green with worn silver edges via Geometry Pointiness or Ambient Occlusion, dark rust blooms in recessed crevices masked by Noise and Color Ramp, granular pitted Voronoi micro-bump, and contrasting glossy paint vs. rough chalky rust.",
+      "elapsed_s": 14.842,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 181,
+      "output_tokens": 2176,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_super_hard_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep2_base_test_super_hard_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 27.7,
+          "std_rgb": 21.8
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  },
+  {
+    "case_id": "test_super_hard_01",
+    "repeat": 3,
+    "agent": {
+      "id": "test_super_hard_01",
+      "difficulty": "super_hard",
+      "prompt": "Ornate Victorian cast-iron gate painted forest green with worn silver edges via Geometry Pointiness or Ambient Occlusion, dark rust blooms in recessed crevices masked by Noise and Color Ramp, granular pitted Voronoi micro-bump, and contrasting glossy paint vs. rough chalky rust.",
+      "elapsed_s": 50.05,
+      "steps": 2,
+      "iterations": 2,
+      "input_tokens": 7638,
+      "output_tokens": 5780,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_super_hard_01/iter_1.png",
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_super_hard_01/iter_2.png"
+      ],
+      "last_error": null,
+      "agent_failed": null,
+      "critique": "Surface is too smooth and lacks the granular pitted Voronoi micro-bump. Worn silver edges are barely visible, and rust blooms are too subtle.",
+      "fault_injected": false,
+      "plan_count": 1,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_super_hard_01/shader.py",
+      "trace_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_agent_test_super_hard_01/trace.json",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 26.72,
+          "std_rgb": 20.62
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    },
+    "baseline": {
+      "id": "test_super_hard_01",
+      "difficulty": "super_hard",
+      "prompt": "Ornate Victorian cast-iron gate painted forest green with worn silver edges via Geometry Pointiness or Ambient Occlusion, dark rust blooms in recessed crevices masked by Noise and Color Ramp, granular pitted Voronoi micro-bump, and contrasting glossy paint vs. rough chalky rust.",
+      "elapsed_s": 15.345,
+      "steps": 1,
+      "iterations": 0,
+      "input_tokens": 181,
+      "output_tokens": 2409,
+      "render_paths": [
+        "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_super_hard_01/iter_1.png"
+      ],
+      "last_error": null,
+      "shader_path": "/Users/momeen/Desktop/projects/substance/renders/final_rep3_base_test_super_hard_01/shader.py",
+      "grade": {
+        "programmatic_pass": true,
+        "agent2_passed": false,
+        "render_ok": true,
+        "png_ok": true,
+        "png_stats": {
+          "visible_pixels": 35782,
+          "mean_rgb": 26.69,
+          "std_rgb": 20.69
+        },
+        "assigned_ok": true,
+        "nodes_ok": true,
+        "missing_nodes": [],
+        "required_any_ok": true
+      }
+    }
+  }
+]
