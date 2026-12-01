@@ -1,6 +1,8 @@
 # Substance: Procedural Blender Material Agent
 
-An agent loop for generating procedural Blender 5.x shader node graphs (`bpy`) from natural-language prompts using a guarded multi-agent LangGraph pipeline.
+> Note: YOU NEED Blender 5.x installed and added to PATH! I also used `gemini-4-hydrogen` which (I think) is not available on the free tier of Google AI Studio, so there may be differences with older models.
+
+An agent loop for generating procedural Blender 5.x shader node graphs (`bpy`) from natural-language prompts using a proper multi-agent LangGraph pipeline.
 
 ![One of the iterations from the final test suite](data/preview.png)
 
@@ -102,14 +104,14 @@ Given a text description of a material, the system:
 └── shaderballtest.blend # Headless Cycles render scene
 ```
 
-## Running Evaluation
+## Running and Evaluation
 
 ```bash
 # Requires Blender 5.x on PATH and GEMINI_API_KEY in .env
 pip install -r requirements.txt
 
 # Run full frozen test suite (uncached)
-python3 eval.py --suite all --cases data/test_cases.json --out-dir results/final --no-cache
+python3 eval.py --suite all --cases data/test_cases.json --out-dir results/demo --no-cache
 ```
 
 You can see the renders for yourself in `/renders`!
