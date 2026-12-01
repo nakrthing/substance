@@ -65,7 +65,7 @@ flowchart TD
 
 Excalidraw Graph (my plan):
 
-![Original Graph](data/lang_Graph.png)
+![Original Graph](data/lang_graph.png)
 
 ### Shared State and Architectural Choices
 
